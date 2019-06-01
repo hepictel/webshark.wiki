@@ -8,7 +8,7 @@ Development Guide & Quick Reference
 
 ## sharkd
 ### Commands
-The following examples illustrate the `sharkd` JSON API usage
+The following examples extracted from [tests](https://github.com/wireshark/wireshark/blob/master/test/suite_sharkd.py) illustrate the baseline `sharkd` JSON API usage
 
 #### Status
 ```json
