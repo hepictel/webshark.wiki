@@ -11,34 +11,33 @@ Development Guide & Quick Reference
 The following examples illustrate the `sharkd` JSON API usage
 
 #### Status
-```
+```json
  {"req": "status"}
 ```
 ###### Example
-```
+```json
 {"frames": 0, "duration": 0.0},
 ```
 
 
 -----
 #### Load PCAP
-```
+```json
 {"req": "load", "file": capture_file('dhcp.pcap')}
 ```
 ###### Example
-```
- {"frames": 4, "duration": 0.070345000,
-                "filename": "dhcp.pcap", "filesize": 1400}
+```json
+ {"frames": 4, "duration": 0.070345000,"filename": "dhcp.pcap", "filesize": 1400}
 ```
 
 
 -----
 #### Analyse
-```
+```json
  {"req": "analyse"}
 ```
 ###### Example
-```
+```json
  {"frames": 4, "protocols": ["frame", "eth", "ethertype", "ip", "udp",
                                         "dhcp"], "first": 1102274184.317452908, "last": 1102274184.387798071}
 ```
@@ -46,108 +45,108 @@ The following examples illustrate the `sharkd` JSON API usage
 
 -----
 #### Check
-```
+```json
  {"req": "check"}
 ```
 ###### Example
-```
+```json
 {"req": "check", "filter": "ip", "field": "ip"}
 ```
-```
+```json
 {"err": 0, "filter": "ok", "field": "ok"}
 ```
 
 
 -----
 #### Complete
-```
+```json
 {"req": "complete"}
 ```
 ###### Example
-```
+```json
 {"req": "complete", "field": "frame.le"}
 ```
-```
+```json
 {"req": "complete", "pref": "tcp."}
 ```
 
 
 -----
 #### Frames
-```
+```json
 {"req": "frames"}
 ```
 
 
 -----
 #### Tap
-```
+```json
 {"req": "tap"}
 ```
 ###### Example
-```
+```json
 {"req": "tap", "tap0": "conv:Ethernet", "tap1": "endpt:TCP"}
 ```
 -----
 
 #### Follow
-```
+```json
 {"req": "follow", "follow": "UDP", "filter": "frame.number==1"}
 ```
 
 -----
 #### IOGraph
-```
+```json
  {"req": "iograph"}
 ```
 ###### Example
-```
+```json
  {"req": "iograph", "graph0": "max:udp.length", "filter0": "udp.length"}
 ```
-```
+```json
 {"req": "iograph", "graph0": "packets", "graph1": "bytes"},
 ```
 
 -----
 #### Intervals
-```
+```json
 {"req": "intervals"}
 ```
 ###### Example
-```
+```json
 {"req": "intervals", "interval": 1},
 {"req": "intervals", "filter": "frame.number <= 2"}
 ```
 
 -----
 #### Frame
-```
+```json
 {"req": "frame", "frame": 2}
 ```
 
 -----
 #### Frame + Protocol
-```
+```json
 {"req": "frame", "frame": 2, "proto": True}
 ```
 
 -----
 #### Comment
-```
+```json
 {"req": "setcomment", "frame": 99999, "comment": "meh\nbaz"}
 ```
 
 
 -----
 #### SetConf
-```
+```json
 {"req": "setconf", "name": "tcp.check_checksum", "value": "TRUE"}
 ```
 
 
 -----
 #### DumpConf
-```
+```json
 {"req": "dumpconf"}
 ```
 
@@ -155,14 +154,14 @@ The following examples illustrate the `sharkd` JSON API usage
 -----
 #### Download
 ###### Secrets
-```
+```json
  {"req": "download", "token": "ssl-secrets"}
 ```
 
 
 -----
 #### Bye
-```
+```json
  {"req": "bye"}
 ```
 
