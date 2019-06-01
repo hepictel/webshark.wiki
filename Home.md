@@ -71,10 +71,12 @@ Development Guide & Quick Reference
 {"req": "tap", "tap0": "conv:Ethernet", "tap1": "endpt:TCP"}
 ```
 -----
+
 #### Follow
-````
+```
 {"req": "follow", "follow": "UDP", "filter": "frame.number==1"}
 ```
+
 -----
 #### IOGraph
 ```
@@ -87,6 +89,7 @@ Development Guide & Quick Reference
 ```
 {"req": "iograph", "graph0": "packets", "graph1": "bytes"},
 ```
+
 -----
 #### Intervals
 ```
@@ -97,26 +100,31 @@ Development Guide & Quick Reference
 {"req": "intervals", "interval": 1},
 {"req": "intervals", "filter": "frame.number <= 2"}
 ```
+
 -----
 #### Frame
 ```
 {"req": "frame", "frame": 2}
 ```
+
 -----
 #### Frame + Protocol
 ```
 {"req": "frame", "frame": 2, "proto": True}
 ```
+
 -----
 #### Comment
 ```
 {"req": "setcomment", "frame": 99999, "comment": "meh\nbaz"}
 ```
+
 -----
 #### SetConf
 ```
 {"req": "setconf", "name": "tcp.check_checksum", "value": "TRUE"}
 ```
+-----
 #### DumpConf
 ````
 {"req": "dumpconf"}
