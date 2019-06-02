@@ -15,19 +15,20 @@ This command should be executed to retrieve the results of any operation.
 ```json
  {"req": "status"}
 ```
-###### Example
+###### Example Output
 ```json
-{"frames": 0, "duration": 0.0},
+{"frames": 0, "duration": 0.0}
 ```
 
 
 -----
 #### Load PCAP
-```json
+```
 {"req": "load", "file": capture_file('dhcp.pcap')}
 ```
 ###### Example
 ```json
+{"req": "status"},
  {"frames": 4, "duration": 0.070345000,"filename": "dhcp.pcap", "filesize": 1400}
 ```
 
