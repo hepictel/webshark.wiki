@@ -11,6 +11,7 @@ Development Guide & Quick Reference
 The following examples extracted from [tests](https://github.com/wireshark/wireshark/blob/master/test/suite_sharkd.py) illustrate the baseline `sharkd` JSON API usage
 
 #### Status
+This command should be executed to retrieve the results of any operation.
 ```json
  {"req": "status"}
 ```
